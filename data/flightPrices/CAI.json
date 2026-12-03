@@ -1,1501 +1,290 @@
 {
-  "SDF": {
-    "min": 55,
-    "median": 1512,
-    "max": 4901,
-    "samples": 68
-  },
-  "IAD": {
-    "min": 55,
-    "median": 1413,
-    "max": 1620,
-    "samples": 70
-  },
-  "EWR": {
+  "CGK": {
     "min": 50,
-    "median": 993,
-    "max": 1004,
-    "samples": 52
-  },
-  "PHL": {
-    "min": 50,
-    "median": 1065,
-    "max": 1689,
-    "samples": 56
-  },
-  "PDX": {
-    "min": 50,
-    "median": 1662,
-    "max": 2191,
-    "samples": 68
-  },
-  "DCA": {
-    "min": 55,
-    "median": 1439,
-    "max": 1530,
-    "samples": 68
-  },
-  "PVD": {
-    "min": 55,
-    "median": 1751,
-    "max": 2199,
-    "samples": 58
-  },
-  "ONT": {
-    "min": 57,
-    "median": 3791,
-    "max": 3943,
-    "samples": 26
-  },
-  "JAX": {
-    "min": 50,
-    "median": 2258,
-    "max": 3341,
-    "samples": 72
-  },
-  "MCCARRAN": {
-    "min": 193,
-    "median": 253,
-    "max": 270,
-    "samples": 3
-  },
-  "SLC": {
-    "min": 50,
-    "median": 1939,
-    "max": 2345,
-    "samples": 88
-  },
-  "MEM": {
-    "min": 53,
-    "median": 2186,
-    "max": 5020,
-    "samples": 48
-  },
-  "BOS": {
-    "min": 855,
-    "median": 996,
-    "max": 1263,
-    "samples": 66
-  },
-  "RDU": {
-    "min": 51,
-    "median": 1344,
-    "max": 1843,
-    "samples": 56
-  },
-  "HNL": {
-    "min": 52,
-    "median": 1795,
-    "max": 2357,
-    "samples": 100
-  },
-  "SFO": {
-    "min": 50,
-    "median": 1394,
-    "max": 1669,
-    "samples": 74
-  },
-  "LAX": {
-    "min": 50,
-    "median": 1632,
-    "max": 1813,
-    "samples": 58
-  },
-  "LGB": {
-    "min": 59,
-    "median": 6155,
-    "max": 6688,
-    "samples": 24
-  },
-  "SAN": {
-    "min": 55,
-    "median": 1644,
-    "max": 1894,
-    "samples": 58
-  },
-  "MSY": {
-    "min": 50,
-    "median": 1641,
-    "max": 5329,
-    "samples": 54
-  },
-  "STL": {
-    "min": 52,
-    "median": 1334,
-    "max": 1681,
-    "samples": 72
-  },
-  "JAC": {
-    "min": 55,
-    "median": 1720,
-    "max": 1745,
-    "samples": 22
-  },
-  "PIT": {
-    "min": 2072,
-    "median": 2322,
-    "max": 5464,
-    "samples": 24
-  },
-  "CLE": {
-    "min": 50,
-    "median": 1475,
-    "max": 1937,
-    "samples": 90
-  },
-  "PLP": {
-    "min": 91,
-    "median": 277,
-    "max": 277,
-    "samples": 2
-  },
-  "CJS": {
-    "min": 55,
-    "median": 2551,
-    "max": 3747,
-    "samples": 28
-  },
-  "AEP": {
-    "min": 55,
-    "median": 2342,
-    "max": 2370,
-    "samples": 58
-  },
-  "AUA": {
-    "min": 55,
-    "median": 2494,
-    "max": 3001,
-    "samples": 56
-  },
-  "RFD": {
-    "min": 849,
-    "median": 849,
-    "max": 849,
-    "samples": 1
-  },
-  "ILM": {
-    "min": 52,
-    "median": 2463,
-    "max": 5310,
-    "samples": 38
-  },
-  "BRC": {
-    "min": 55,
-    "median": 2956,
-    "max": 3076,
-    "samples": 34
-  },
-  "SJC": {
-    "min": 58,
-    "median": 1954,
-    "max": 4158,
-    "samples": 40
-  },
-  "GDT": {
-    "min": 3153,
-    "median": 6844,
-    "max": 6844,
-    "samples": 24
-  },
-  "PLS": {
-    "min": 50,
-    "median": 3048,
-    "max": 3678,
-    "samples": 56
-  },
-  "SLU": {
-    "min": 50,
-    "median": 1793,
-    "max": 3536,
-    "samples": 60
-  },
-  "QQQ": {
-    "min": 91,
-    "median": 277,
-    "max": 277,
-    "samples": 2
-  },
-  "SJO": {
-    "min": 55,
-    "median": 1722,
-    "max": 1870,
-    "samples": 40
-  },
-  "IDH": {
-    "min": 91,
-    "median": 277,
-    "max": 277,
-    "samples": 2
-  },
-  "AYC": {
-    "min": 277,
-    "median": 277,
-    "max": 277,
-    "samples": 1
-  },
-  "AIA": {
-    "min": 50,
-    "median": 5690,
-    "max": 7204,
-    "samples": 56
-  },
-  "TPE": {
-    "min": 50,
-    "median": 1181,
-    "max": 1319,
-    "samples": 40
-  },
-  "TSF": {
-    "min": 394,
-    "median": 402,
-    "max": 482,
-    "samples": 3
-  },
-  "NRT": {
-    "min": 50,
-    "median": 1324,
-    "max": 1769,
-    "samples": 54
-  },
-  "DPS": {
-    "min": 914,
-    "median": 1050,
-    "max": 1343,
-    "samples": 48
-  },
-  "YEW": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "BRN": {
-    "min": 353,
-    "median": 381,
-    "max": 391,
-    "samples": 3
-  },
-  "KIX": {
-    "min": 50,
-    "median": 1681,
-    "max": 1815,
-    "samples": 54
-  },
-  "NAP": {
-    "min": 489,
-    "median": 498,
-    "max": 498,
-    "samples": 12
-  },
-  "COS": {
-    "min": 55,
-    "median": 2065,
-    "max": 2442,
-    "samples": 16
-  },
-  "VCE": {
-    "min": 50,
-    "median": 568,
-    "max": 673,
-    "samples": 88
-  },
-  "DEN": {
-    "min": 55,
-    "median": 1597,
-    "max": 2008,
-    "samples": 66
-  },
-  "EDI": {
-    "min": 55,
-    "median": 794,
-    "max": 832,
-    "samples": 72
-  },
-  "OAK": {
-    "min": 2171,
-    "median": 2801,
-    "max": 3537,
-    "samples": 54
-  },
-  "ATL": {
-    "min": 54,
-    "median": 1262,
-    "max": 1407,
-    "samples": 78
-  },
-  "HKG": {
-    "min": 50,
-    "median": 946,
-    "max": 1303,
+    "median": 845,
+    "max": 1011,
     "samples": 82
-  },
-  "SGN": {
-    "min": 55,
-    "median": 1231,
-    "max": 1559,
-    "samples": 38
-  },
-  "PVT": {
-    "min": 193,
-    "median": 253,
-    "max": 274,
-    "samples": 3
-  },
-  "NGO": {
-    "min": 50,
-    "median": 1633,
-    "max": 1767,
-    "samples": 60
   },
   "ORD": {
     "min": 55,
-    "median": 1110,
-    "max": 1357,
-    "samples": 84
+    "median": 780,
+    "max": 929,
+    "samples": 102
   },
-  "CGK": {
-    "min": 882,
-    "median": 1076,
-    "max": 1280,
-    "samples": 60
-  },
-  "ZRH": {
+  "PDX": {
     "min": 50,
-    "median": 572,
-    "max": 694,
-    "samples": 106
-  },
-  "BON": {
-    "min": 50,
-    "median": 2014,
-    "max": 3487,
-    "samples": 60
-  },
-  "DAD": {
-    "min": 50,
-    "median": 1194,
-    "max": 1265,
-    "samples": 84
-  },
-  "CPT": {
-    "min": 1106,
-    "median": 1439,
-    "max": 1909,
-    "samples": 54
-  },
-  "PUJ": {
-    "min": 50,
-    "median": 1236,
-    "max": 3942,
-    "samples": 28
-  },
-  "SFB": {
-    "min": 924,
-    "median": 993,
-    "max": 993,
-    "samples": 2
-  },
-  "ORY": {
-    "min": 50,
-    "median": 499,
-    "max": 523,
-    "samples": 34
-  },
-  "DMK": {
-    "min": 1287,
-    "median": 1287,
-    "max": 1287,
-    "samples": 18
-  },
-  "AQJ": {
-    "min": 55,
-    "median": 473,
-    "max": 938,
-    "samples": 34
-  },
-  "AVV": {
-    "min": 1903,
-    "median": 1988,
-    "max": 1988,
-    "samples": 18
-  },
-  "HKT": {
-    "min": 50,
-    "median": 929,
-    "max": 1075,
-    "samples": 70
-  },
-  "ZQN": {
-    "min": 2127,
-    "median": 2359,
-    "max": 2499,
-    "samples": 66
-  },
-  "SAV": {
-    "min": 56,
-    "median": 4895,
-    "max": 5891,
-    "samples": 34
-  },
-  "FAI": {
-    "min": 2984,
-    "median": 2984,
-    "max": 2984,
-    "samples": 6
-  },
-  "YUL": {
-    "min": 55,
-    "median": 1237,
-    "max": 1537,
-    "samples": 58
-  },
-  "BUE": {
-    "min": 50,
-    "median": 2126,
-    "max": 2477,
-    "samples": 52
-  },
-  "BGI": {
-    "min": 1035,
-    "median": 2200,
-    "max": 2938,
-    "samples": 72
-  },
-  "SVD": {
-    "min": 57,
-    "median": 6557,
-    "max": 6557,
-    "samples": 16
-  },
-  "SLO": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "SAF": {
-    "min": 55,
-    "median": 3630,
-    "max": 6021,
-    "samples": 58
-  },
-  "SZX": {
-    "min": 561,
-    "median": 1371,
-    "max": 1549,
-    "samples": 48
-  },
-  "MCO": {
-    "min": 55,
-    "median": 1639,
-    "max": 2199,
+    "median": 1093,
+    "max": 1208,
     "samples": 76
-  },
-  "IDA": {
-    "min": 55,
-    "median": 1915,
-    "max": 5143,
-    "samples": 100
-  },
-  "YLW": {
-    "min": 55,
-    "median": 1697,
-    "max": 2325,
-    "samples": 42
-  },
-  "JRO": {
-    "min": 790,
-    "median": 1708,
-    "max": 1844,
-    "samples": 36
-  },
-  "GVA": {
-    "min": 55,
-    "median": 714,
-    "max": 1093,
-    "samples": 52
-  },
-  "YYC": {
-    "min": 55,
-    "median": 2074,
-    "max": 2115,
-    "samples": 48
-  },
-  "PHX": {
-    "min": 51,
-    "median": 1250,
-    "max": 1800,
-    "samples": 54
-  },
-  "BUD": {
-    "min": 55,
-    "median": 552,
-    "max": 688,
-    "samples": 70
-  },
-  "HAN": {
-    "min": 50,
-    "median": 905,
-    "max": 1191,
-    "samples": 60
-  },
-  "BKK": {
-    "min": 50,
-    "median": 901,
-    "max": 1055,
-    "samples": 86
-  },
-  "MCI": {
-    "min": 55,
-    "median": 1314,
-    "max": 1698,
-    "samples": 40
-  },
-  "BHB": {
-    "min": 4403,
-    "median": 4403,
-    "max": 4403,
-    "samples": 6
-  },
-  "MXP": {
-    "min": 50,
-    "median": 612,
-    "max": 679,
-    "samples": 70
-  },
-  "CPH": {
-    "min": 55,
-    "median": 548,
-    "max": 604,
-    "samples": 60
-  },
-  "LAS": {
-    "min": 50,
-    "median": 1237,
-    "max": 1336,
-    "samples": 52
-  },
-  "OGG": {
-    "min": 55,
-    "median": 1987,
-    "max": 2600,
-    "samples": 28
-  },
-  "DWC": {
-    "min": 325,
-    "median": 354,
-    "max": 381,
-    "samples": 3
-  },
-  "BWI": {
-    "min": 54,
-    "median": 1328,
-    "max": 1427,
-    "samples": 68
-  },
-  "CDG": {
-    "min": 50,
-    "median": 651,
-    "max": 825,
-    "samples": 60
-  },
-  "LIM": {
-    "min": 55,
-    "median": 2162,
-    "max": 2522,
-    "samples": 68
-  },
-  "AYP": {
-    "min": 3329,
-    "median": 3329,
-    "max": 3329,
-    "samples": 6
-  },
-  "GDL": {
-    "min": 55,
-    "median": 4261,
-    "max": 4881,
-    "samples": 70
-  },
-  "LIR": {
-    "min": 2103,
-    "median": 2103,
-    "max": 2103,
-    "samples": 6
-  },
-  "TSA": {
-    "min": 1589,
-    "median": 1685,
-    "max": 1685,
-    "samples": 12
-  },
-  "AMS": {
-    "min": 55,
-    "median": 592,
-    "max": 715,
-    "samples": 64
-  },
-  "MDW": {
-    "min": 53,
-    "median": 1469,
-    "max": 1738,
-    "samples": 14
-  },
-  "DXB": {
-    "min": 386,
-    "median": 451,
-    "max": 504,
-    "samples": 72
-  },
-  "BER": {
-    "min": 50,
-    "median": 441,
-    "max": 479,
-    "samples": 88
-  },
-  "ANC": {
-    "min": 1684,
-    "median": 6320,
-    "max": 6557,
-    "samples": 36
-  },
-  "ATH": {
-    "min": 50,
-    "median": 263,
-    "max": 361,
-    "samples": 52
-  },
-  "ARK": {
-    "min": 1223,
-    "median": 1372,
-    "max": 1574,
-    "samples": 18
-  },
-  "GEG": {
-    "min": 51,
-    "median": 1491,
-    "max": 5205,
-    "samples": 38
-  },
-  "ASR": {
-    "min": 50,
-    "median": 589,
-    "max": 624,
-    "samples": 26
-  },
-  "AKL": {
-    "min": 50,
-    "median": 2289,
-    "max": 2934,
-    "samples": 60
-  },
-  "SJD": {
-    "min": 50,
-    "median": 1722,
-    "max": 3430,
-    "samples": 50
-  },
-  "BZN": {
-    "min": 51,
-    "median": 2074,
-    "max": 3381,
-    "samples": 50
-  },
-  "SEA": {
-    "min": 50,
-    "median": 1793,
-    "max": 2315,
-    "samples": 54
-  },
-  "CTG": {
-    "min": 50,
-    "median": 2456,
-    "max": 2502,
-    "samples": 16
-  },
-  "CAN": {
-    "min": 622,
-    "median": 1074,
-    "max": 1097,
-    "samples": 36
-  },
-  "YTN": {
-    "min": 91,
-    "median": 277,
-    "max": 277,
-    "samples": 2
-  },
-  "SYD": {
-    "min": 50,
-    "median": 1685,
-    "max": 2031,
-    "samples": 78
-  },
-  "ABQ": {
-    "min": 1319,
-    "median": 1974,
-    "max": 1974,
-    "samples": 12
-  },
-  "BNE": {
-    "min": 1760,
-    "median": 2197,
-    "max": 2986,
-    "samples": 54
-  },
-  "TUS": {
-    "min": 1667,
-    "median": 6042,
-    "max": 6829,
-    "samples": 30
-  },
-  "IST": {
-    "min": 50,
-    "median": 413,
-    "max": 599,
-    "samples": 70
-  },
-  "MEX": {
-    "min": 55,
-    "median": 2262,
-    "max": 2542,
-    "samples": 56
-  },
-  "HND": {
-    "min": 1034,
-    "median": 1125,
-    "max": 1574,
-    "samples": 54
-  },
-  "KYA": {
-    "min": 315,
-    "median": 315,
-    "max": 315,
-    "samples": 6
-  },
-  "SAW": {
-    "min": 55,
-    "median": 244,
-    "max": 250,
-    "samples": 34
   },
   "YVR": {
     "min": 50,
-    "median": 1416,
-    "max": 1682,
-    "samples": 36
-  },
-  "RTM": {
-    "min": 55,
-    "median": 1133,
-    "max": 1133,
-    "samples": 10
-  },
-  "ROC": {
-    "min": 53,
-    "median": 3339,
-    "max": 6354,
-    "samples": 60
-  },
-  "SKG": {
-    "min": 50,
-    "median": 393,
-    "max": 912,
-    "samples": 54
-  },
-  "MEL": {
-    "min": 50,
-    "median": 1896,
-    "max": 2262,
-    "samples": 84
-  },
-  "CLT": {
-    "min": 55,
-    "median": 1257,
-    "max": 1315,
+    "median": 957,
+    "max": 1103,
     "samples": 64
   },
-  "CMN": {
+  "LAX": {
     "min": 50,
-    "median": 561,
-    "max": 610,
-    "samples": 38
+    "median": 804,
+    "max": 945,
+    "samples": 60
   },
-  "HRG": {
-    "min": 50,
-    "median": 193,
-    "max": 243,
+  "IAD": {
+    "min": 55,
+    "median": 857,
+    "max": 1109,
+    "samples": 72
+  },
+  "BWI": {
+    "min": 54,
+    "median": 1150,
+    "max": 3963,
     "samples": 80
   },
-  "BIO": {
-    "min": 476,
-    "median": 476,
-    "max": 476,
-    "samples": 6
-  },
-  "LGW": {
-    "min": 55,
-    "median": 668,
-    "max": 1137,
-    "samples": 58
-  },
-  "FLL": {
+  "STT": {
     "min": 50,
-    "median": 1891,
-    "max": 3297,
-    "samples": 94
-  },
-  "DBV": {
-    "min": 55,
-    "median": 802,
-    "max": 1056,
+    "median": 5561,
+    "max": 6083,
     "samples": 34
   },
-  "SUB": {
+  "YTZ": {
     "min": 50,
-    "median": 1744,
-    "max": 2119,
-    "samples": 108
-  },
-  "BNA": {
-    "min": 54,
-    "median": 1812,
-    "max": 2167,
-    "samples": 44
-  },
-  "HOU": {
-    "min": 54,
-    "median": 1024,
-    "max": 1556,
-    "samples": 56
-  },
-  "FKB": {
-    "min": 385,
-    "median": 445,
-    "max": 466,
-    "samples": 3
-  },
-  "DAR": {
-    "min": 55,
-    "median": 761,
-    "max": 1707,
-    "samples": 54
-  },
-  "SPU": {
-    "min": 55,
-    "median": 711,
-    "max": 2491,
-    "samples": 50
-  },
-  "PLY": {
-    "min": 277,
-    "median": 277,
-    "max": 277,
-    "samples": 1
-  },
-  "YSN": {
-    "min": 91,
-    "median": 277,
-    "max": 277,
-    "samples": 2
-  },
-  "TUL": {
-    "min": 55,
-    "median": 1338,
-    "max": 3569,
-    "samples": 50
-  },
-  "TPA": {
-    "min": 55,
-    "median": 1568,
-    "max": 1795,
-    "samples": 62
-  },
-  "RAK": {
-    "min": 55,
-    "median": 569,
-    "max": 1194,
-    "samples": 52
-  },
-  "MDE": {
-    "min": 50,
-    "median": 2717,
-    "max": 8169,
-    "samples": 26
-  },
-  "JNU": {
-    "min": 1789,
-    "median": 2263,
-    "max": 6817,
-    "samples": 30
-  },
-  "PRG": {
-    "min": 55,
-    "median": 452,
-    "max": 544,
-    "samples": 58
-  },
-  "GMP": {
-    "min": 50,
-    "median": 2321,
-    "max": 2489,
-    "samples": 38
-  },
-  "CUN": {
-    "min": 50,
-    "median": 1820,
-    "max": 2180,
-    "samples": 44
-  },
-  "AMM": {
-    "min": 50,
-    "median": 415,
-    "max": 432,
-    "samples": 62
-  },
-  "MHT": {
-    "min": 5258,
-    "median": 5258,
-    "max": 5258,
-    "samples": 6
-  },
-  "CIA": {
-    "min": 367,
-    "median": 489,
-    "max": 600,
-    "samples": 3
-  },
-  "CHS": {
-    "min": 53,
-    "median": 1449,
-    "max": 1610,
-    "samples": 76
-  },
-  "BOG": {
-    "min": 55,
-    "median": 2438,
-    "max": 3184,
-    "samples": 56
-  },
-  "LGA": {
-    "min": 943,
-    "median": 1218,
-    "max": 1650,
-    "samples": 36
-  },
-  "XOX": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "GSP": {
-    "min": 55,
-    "median": 1960,
-    "max": 7046,
-    "samples": 42
-  },
-  "JTR": {
-    "min": 50,
-    "median": 462,
-    "max": 825,
-    "samples": 52
-  },
-  "EZE": {
-    "min": 50,
-    "median": 1803,
-    "max": 2214,
-    "samples": 76
-  },
-  "BIL": {
-    "min": 1509,
-    "median": 2164,
-    "max": 2164,
-    "samples": 12
-  },
-  "OCJ": {
-    "min": 2767,
-    "median": 8079,
-    "max": 8079,
-    "samples": 12
-  },
-  "REU": {
-    "min": 458,
-    "median": 458,
-    "max": 458,
-    "samples": 1
-  },
-  "MUC": {
-    "min": 50,
-    "median": 609,
-    "max": 661,
-    "samples": 54
-  },
-  "BZE": {
-    "min": 50,
-    "median": 2239,
-    "max": 2255,
-    "samples": 22
-  },
-  "CMH": {
-    "min": 55,
-    "median": 1452,
-    "max": 1799,
-    "samples": 64
-  },
-  "BLQ": {
-    "min": 55,
-    "median": 468,
-    "max": 572,
-    "samples": 64
-  },
-  "ITM": {
-    "min": 50,
-    "median": 1417,
-    "max": 2204,
-    "samples": 84
-  },
-  "VCP": {
-    "min": 55,
-    "median": 2202,
-    "max": 2598,
-    "samples": 20
-  },
-  "SDU": {
-    "min": 55,
-    "median": 2104,
-    "max": 2853,
-    "samples": 58
-  },
-  "CVG": {
-    "min": 55,
-    "median": 1515,
-    "max": 1741,
+    "median": 872,
+    "max": 1143,
     "samples": 82
   },
-  "OPO": {
-    "min": 55,
-    "median": 601,
-    "max": 878,
-    "samples": 54
+  "DTW": {
+    "min": 50,
+    "median": 1131,
+    "max": 1229,
+    "samples": 66
+  },
+  "LAS": {
+    "min": 50,
+    "median": 1109,
+    "max": 1609,
+    "samples": 86
+  },
+  "RDU": {
+    "min": 50,
+    "median": 1131,
+    "max": 1529,
+    "samples": 88
+  },
+  "JAC": {
+    "min": 3554,
+    "median": 6702,
+    "max": 7217,
+    "samples": 24
   },
   "IND": {
-    "min": 50,
-    "median": 1751,
-    "max": 2606,
-    "samples": 84
-  },
-  "CTM": {
     "min": 55,
-    "median": 5444,
-    "max": 5884,
-    "samples": 32
-  },
-  "ZAG": {
-    "min": 50,
-    "median": 499,
-    "max": 659,
-    "samples": 82
-  },
-  "ARN": {
-    "min": 50,
-    "median": 505,
-    "max": 649,
-    "samples": 76
-  },
-  "LJU": {
-    "min": 55,
-    "median": 617,
-    "max": 1672,
-    "samples": 56
-  },
-  "DWS": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "ICN": {
-    "min": 50,
-    "median": 955,
-    "max": 1175,
-    "samples": 64
-  },
-  "DENVER": {
-    "min": 54,
-    "median": 1397,
-    "max": 1521,
-    "samples": 36
-  },
-  "CHC": {
-    "min": 50,
-    "median": 2456,
-    "max": 2848,
-    "samples": 60
-  },
-  "VER": {
-    "min": 4872,
-    "median": 4872,
-    "max": 4872,
-    "samples": 6
-  },
-  "YYJ": {
-    "min": 55,
-    "median": 1631,
-    "max": 1839,
-    "samples": 26
-  },
-  "YTZ": {
-    "min": 51,
-    "median": 1345,
-    "max": 2009,
-    "samples": 26
-  },
-  "MBS": {
-    "min": 50,
-    "median": 2212,
-    "max": 3682,
-    "samples": 58
-  },
-  "ACK": {
-    "min": 55,
-    "median": 5760,
-    "max": 6942,
-    "samples": 52
-  },
-  "RSW": {
-    "min": 50,
-    "median": 2379,
-    "max": 6022,
-    "samples": 20
-  },
-  "SIN": {
-    "min": 50,
-    "median": 793,
-    "max": 844,
-    "samples": 82
-  },
-  "EIN": {
-    "min": 55,
-    "median": 586,
-    "max": 586,
-    "samples": 30
-  },
-  "BUR": {
-    "min": 51,
-    "median": 1457,
-    "max": 3403,
-    "samples": 110
-  },
-  "ZNZ": {
-    "min": 817,
-    "median": 1187,
-    "max": 1272,
-    "samples": 30
-  },
-  "YYZ": {
-    "min": 55,
-    "median": 1435,
-    "max": 2018,
-    "samples": 56
+    "median": 1134,
+    "max": 1432,
+    "samples": 70
   },
   "AUS": {
     "min": 51,
-    "median": 1338,
-    "max": 1906,
-    "samples": 60
+    "median": 965,
+    "max": 1111,
+    "samples": 72
   },
-  "VST": {
-    "min": 445,
-    "median": 445,
-    "max": 445,
-    "samples": 1
+  "LGW": {
+    "min": 396,
+    "median": 557,
+    "max": 729,
+    "samples": 72
   },
-  "GIG": {
-    "min": 50,
-    "median": 1625,
-    "max": 2023,
-    "samples": 86
+  "DCA": {
+    "min": 53,
+    "median": 847,
+    "max": 1183,
+    "samples": 82
   },
-  "CUZ": {
-    "min": 4962,
-    "median": 4962,
-    "max": 4962,
+  "OCJ": {
+    "min": 1843,
+    "median": 1843,
+    "max": 1843,
     "samples": 6
   },
-  "MIA": {
+  "YYC": {
+    "min": 55,
+    "median": 1235,
+    "max": 1302,
+    "samples": 100
+  },
+  "MEX": {
     "min": 50,
-    "median": 1735,
-    "max": 2184,
-    "samples": 78
+    "median": 1349,
+    "max": 1570,
+    "samples": 96
   },
-  "CID": {
+  "BOG": {
+    "min": 55,
+    "median": 1877,
+    "max": 2318,
+    "samples": 70
+  },
+  "NRT": {
     "min": 50,
-    "median": 2056,
-    "max": 3205,
-    "samples": 84
+    "median": 994,
+    "max": 1143,
+    "samples": 70
   },
-  "IGU": {
-    "min": 55,
-    "median": 1973,
-    "max": 2292,
-    "samples": 22
-  },
-  "JFK": {
-    "min": 55,
-    "median": 1541,
-    "max": 1707,
-    "samples": 60
-  },
-  "BUF": {
-    "min": 58,
-    "median": 5795,
-    "max": 5949,
-    "samples": 20
-  },
-  "BCN": {
-    "min": 55,
-    "median": 479,
-    "max": 701,
+  "GMP": {
+    "min": 50,
+    "median": 2287,
+    "max": 3142,
     "samples": 52
   },
-  "RNO": {
-    "min": 1651,
-    "median": 1651,
-    "max": 1651,
-    "samples": 6
+  "PIT": {
+    "min": 932,
+    "median": 932,
+    "max": 932,
+    "samples": 2
   },
-  "RAP": {
+  "VCE": {
     "min": 50,
-    "median": 3436,
-    "max": 7140,
-    "samples": 38
-  },
-  "KEF": {
-    "min": 50,
-    "median": 1268,
-    "max": 1432,
+    "median": 411,
+    "max": 577,
     "samples": 82
   },
-  "LHR": {
+  "ITM": {
     "min": 50,
-    "median": 787,
-    "max": 1059,
-    "samples": 82
+    "median": 1405,
+    "max": 1452,
+    "samples": 70
   },
-  "IAH": {
-    "min": 50,
-    "median": 1491,
-    "max": 1866,
-    "samples": 74
+  "QQQ": {
+    "min": 81,
+    "median": 91,
+    "max": 91,
+    "samples": 2
   },
-  "MKE": {
+  "JAN": {
+    "min": 59,
+    "median": 5721,
+    "max": 7017,
+    "samples": 44
+  },
+  "TSF": {
+    "min": 334,
+    "median": 345,
+    "max": 422,
+    "samples": 3
+  },
+  "CDG": {
     "min": 55,
-    "median": 2096,
-    "max": 5903,
+    "median": 424,
+    "max": 460,
+    "samples": 68
+  },
+  "MEL": {
+    "min": 50,
+    "median": 1940,
+    "max": 2388,
+    "samples": 82
+  },
+  "DMK": {
+    "min": 746,
+    "median": 1319,
+    "max": 3444,
     "samples": 42
   },
-  "OMA": {
-    "min": 55,
-    "median": 3340,
-    "max": 4585,
-    "samples": 56
-  },
-  "RDM": {
-    "min": 2170,
-    "median": 3340,
-    "max": 6042,
+  "YHM": {
+    "min": 817,
+    "median": 847,
+    "max": 919,
     "samples": 18
   },
-  "SMF": {
-    "min": 52,
-    "median": 1736,
-    "max": 2434,
-    "samples": 66
-  },
-  "DTW": {
+  "ZAG": {
     "min": 55,
-    "median": 1708,
-    "max": 2037,
+    "median": 613,
+    "max": 680,
     "samples": 70
+  },
+  "HND": {
+    "min": 55,
+    "median": 993,
+    "max": 1143,
+    "samples": 54
+  },
+  "YQB": {
+    "min": 51,
+    "median": 1092,
+    "max": 1965,
+    "samples": 26
+  },
+  "STL": {
+    "min": 1072,
+    "median": 1195,
+    "max": 1527,
+    "samples": 72
+  },
+  "SLU": {
+    "min": 1250,
+    "median": 1459,
+    "max": 2446,
+    "samples": 30
+  },
+  "SAN": {
+    "min": 1085,
+    "median": 1203,
+    "max": 1388,
+    "samples": 84
+  },
+  "BNE": {
+    "min": 1766,
+    "median": 2014,
+    "max": 2198,
+    "samples": 60
+  },
+  "DUB": {
+    "min": 55,
+    "median": 475,
+    "max": 534,
+    "samples": 58
+  },
+  "VCP": {
+    "min": 2107,
+    "median": 2310,
+    "max": 2319,
+    "samples": 48
+  },
+  "ICN": {
+    "min": 50,
+    "median": 837,
+    "max": 1083,
+    "samples": 78
+  },
+  "CNX": {
+    "min": 55,
+    "median": 971,
+    "max": 3229,
+    "samples": 36
   },
   "PSS": {
     "min": 55,
-    "median": 5392,
-    "max": 5627,
-    "samples": 20
-  },
-  "STN": {
-    "min": 55,
-    "median": 731,
-    "max": 933,
-    "samples": 74
-  },
-  "MSO": {
-    "min": 1725,
-    "median": 3593,
-    "max": 5708,
-    "samples": 18
-  },
-  "FCO": {
-    "min": 55,
-    "median": 476,
-    "max": 558,
-    "samples": 66
-  },
-  "LIS": {
-    "min": 50,
-    "median": 538,
-    "max": 697,
-    "samples": 104
-  },
-  "MRY": {
-    "min": 55,
-    "median": 1318,
-    "max": 3157,
-    "samples": 38
-  },
-  "AGP": {
-    "min": 55,
-    "median": 606,
-    "max": 674,
-    "samples": 76
-  },
-  "EAC": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "EAU": {
-    "min": 1107,
-    "median": 1579,
-    "max": 3112,
-    "samples": 42
-  },
-  "CHA": {
-    "min": 55,
-    "median": 1878,
-    "max": 5824,
+    "median": 4303,
+    "max": 4303,
     "samples": 40
   },
-  "SPI": {
-    "min": 6830,
-    "median": 6993,
-    "max": 6993,
-    "samples": 12
-  },
-  "GSO": {
+  "SIN": {
     "min": 50,
-    "median": 1509,
-    "max": 2361,
-    "samples": 74
+    "median": 773,
+    "max": 804,
+    "samples": 88
   },
-  "ADB": {
+  "GDL": {
     "min": 55,
-    "median": 510,
-    "max": 624,
-    "samples": 64
+    "median": 1557,
+    "max": 3352,
+    "samples": 52
   },
-  "MLE": {
-    "min": 50,
-    "median": 467,
-    "max": 618,
-    "samples": 84
-  },
-  "KLM": {
-    "min": 171,
-    "median": 267,
-    "max": 267,
-    "samples": 2
-  },
-  "BHM": {
+  "EDI": {
     "min": 55,
-    "median": 2245,
-    "max": 3428,
-    "samples": 60
-  },
-  "XSP": {
-    "min": 50,
-    "median": 50,
-    "max": 50,
-    "samples": 4
-  }
-}    "min": 55,
-    "median": 1974,
-    "max": 2184,
-    "samples": 44
-  },
-  "STS": {
-    "min": 1540,
-    "median": 1619,
-    "max": 2103,
-    "samples": 54
-  },
-  "RIC": {
-    "min": 1064,
-    "median": 1955,
-    "max": 3364,
-    "samples": 54
-  },
-  "MME": {
-    "min": 809,
-    "median": 841,
-    "max": 841,
-    "samples": 12
-  },
-  "BTR": {
-    "min": 55,
-    "median": 3479,
-    "max": 5123,
-    "samples": 48
-  },
-  "RYY": {
-    "min": 91,
-    "median": 101,
-    "max": 101,
-    "samples": 2
-  },
-  "GAN": {
-    "min": 50,
-    "median": 1256,
-    "max": 1483,
-    "samples": 38
-  },
-  "USM": {
-    "min": 1422,
-    "median": 1488,
-    "max": 1488,
-    "samples": 12
-  },
-  "CHO": {
-    "min": 55,
-    "median": 5960,
-    "max": 8783,
-    "samples": 46
-  },
-  "FAO": {
-    "min": 1155,
-    "median": 1423,
-    "max": 2406,
-    "samples": 42
-  },
-  "FLG": {
-    "min": 58,
-    "median": 7008,
-    "max": 7414,
-    "samples": 28
-  },
-  "SYR": {
-    "min": 55,
-    "median": 5121,
-    "max": 6920,
-    "samples": 22
-  },
-  "SXF": {
-    "min": 91,
-    "median": 101,
-    "max": 101,
-    "samples": 2
+    "median": 828,
+    "max": 1051,
+    "samples": 88
   }
 }
